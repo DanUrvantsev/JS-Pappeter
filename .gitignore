@@ -1,0 +1,4 @@
+/node_modules
+/jest-puppeteer.config.js
+/jest.config.js
+package-lock.json
